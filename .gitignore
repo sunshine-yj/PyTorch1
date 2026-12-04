@@ -1,0 +1,125 @@
+# ============================================================
+#  딥러닝 파이토치 교과서 실습 프로젝트 .gitignore
+#  1) 이 프로젝트 전용   2) 개발 도구·OS   3) 파이썬 공통
+# ============================================================
+
+
+# ------------------------------------------------------------
+# 1. 이 프로젝트 전용
+# ------------------------------------------------------------
+
+# 가상환경 (setup_venv.ps1 -VenvPath .venv2 처럼 만든 것도 포함)
+.venv*/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+conda-meta/
+
+# 데이터셋: 용량이 커서 제외 (예제파일 압축본에서 각 장 data/ 로 복사)
+/data/
+**/data/*
+# 단, 11장 kmeans_pytorch 설치 파일은 requirements.txt 가 쓰므로 포함
+!chap11/data/kmeans_pytorch-*.whl
+
+# 실행 중 자동으로 내려받는 데이터 (torchtext IMDB 등, 7장 MNIST 원본)
+.data/
+MNIST_DATASET/
+
+# 학습한 모델 가중치
+*.pt
+*.pth
+*.ckpt
+
+# 압축 파일
+*.zip
+*.gz
+*.tar.gz
+
+
+# ------------------------------------------------------------
+# 2. 개발 도구 · OS
+# ------------------------------------------------------------
+
+# PyCharm
+.idea/
+
+# VS Code (필요하면 주석 해제)
+# .vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Windows / macOS
+Thumbs.db
+.DS_Store
+
+
+# ------------------------------------------------------------
+# 3. 파이썬 공통
+# ------------------------------------------------------------
+
+# 캐시 · 컴파일 파일
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+
+# 패키지 빌드 결과
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+__pypackages__/
+
+# 로그
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 테스트 · 정적 분석 캐시
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+htmlcov/
+coverage.xml
+nosetests.xml
+*.cover
+*.py.cover
+*.lcov
+cover/
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+cython_debug/
+
+# 비밀 정보 · 개인 설정
+.env
+.envrc
+.pypirc
